@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Enterprises | Expert Repair Services in Chapra</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Animate.css for smooth transitions -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+            transition: all 0.3s ease;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #2563eb, #fb923c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold gradient-text">Smart Enterprises</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-blue-600 font-medium transition">Home</a>
+                    <a href="#services" class="hover:text-blue-600 font-medium transition">Services</a>
+                    <a href="#contact" class="hover:text-blue-600 font-medium transition">Contact</a>
+                </div>
+                <div>
+                    <a href="https://wa.me/917677369882?text=Hello,%20I%20would%20like%20to%20inquire%20about%20your%20repair%20services." 
+                       class="bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition-all shadow-md">
+                        Enquire Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex lg:items-center">
+                <div class="lg:w-1/2 animate__animated animate__fadeInLeft">
+                    <h1 class="text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
+                        Reliable Repair Services <br>
+                        <span class="text-blue-600">at Your Doorstep.</span>
+                    </h1>
+                    <p class="mt-6 text-xl text-slate-600 max-w-lg">
+                        Smart Enterprises provides professional repair solutions for all your home appliances. From ACs to LED TVs, we bring expert hands to your home.
+                    </p>
+                    <div class="mt-10 flex flex-wrap gap-4">
+                        <a href="#services" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition shadow-lg">
+                            Explore Services
+                        </a>
+                        <a href="tel:7677369882" class="bg-white border-2 border-slate-200 text-slate-700 px-8 py-4 rounded-xl font-bold text-lg hover:border-blue-600 transition">
+                            Call 7677369882
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 mt-16 lg:mt-0 relative animate__animated animate__zoomIn">
+                    <!-- Visual Representation of Appliances -->
+                    <div class="relative w-full h-80 lg:h-[500px] flex items-center justify-center">
+                        <div class="absolute w-64 h-64 bg-blue-100 rounded-full blur-3xl opacity-50"></div>
+                        <div class="grid grid-cols-2 gap-4 floating">
+                            <div class="bg-white p-6 rounded-2xl shadow-xl flex flex-col items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-blue-500 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                </svg>
+                                <span class="font-bold">Fast Service</span>
+                            </div>
+                            <div class="bg-white p-6 rounded-2xl shadow-xl flex flex-col items-center justify-center mt-8">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 text-orange-500 mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                                <span class="font-bold">Guaranteed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate__animated animate__fadeInUp">
+                <h2 class="text-3xl font-bold text-slate-900 sm:text-4xl">Our Specializations</h2>
+                <div class="mt-4 w-24 h-1 bg-blue-600 mx-auto rounded-full"></div>
+                <p class="mt-6 text-lg text-slate-600 max-w-2xl mx-auto">
+                    We provide top-tier repair and maintenance services for all major household brands.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1: AC Repair -->
+                <div class="service-card group bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl hover:border-blue-200 transition-all duration-300">
+                    <div class="service-icon w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-11.314l.707.707m11.314 11.314l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">AC Repair</h3>
+                    <p class="text-slate-600 mb-6">Installation, gas charging, and general servicing for Split and Window ACs.</p>
+                    <a href="https://wa.me/917677369882?text=I%20need%20AC%20repair%20service." class="text-blue-600 font-bold inline-flex items-center group-hover:translate-x-2 transition-transform">
+                        Book Now <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- Service 2: Fridge Repair -->
+                <div class="service-card group bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl hover:border-blue-200 transition-all duration-300">
+                    <div class="service-icon w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2zm0 9h14M9 7h1m0 10h1"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fridge Repair</h3>
+                    <p class="text-slate-600 mb-6">Expert fixing for cooling issues, compressor faults, and gas leakage in all refrigerators.</p>
+                    <a href="https://wa.me/917677369882?text=I%20need%20Fridge%20repair%20service." class="text-blue-600 font-bold inline-flex items-center group-hover:translate-x-2 transition-transform">
+                        Book Now <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- Service 3: Washing Machine -->
+                <div class="service-card group bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl hover:border-blue-200 transition-all duration-300">
+                    <div class="service-icon w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 8a4 4 0 100 8 4 4 0 000-8z M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Washing Machine</h3>
+                    <p class="text-slate-600 mb-6">Front load, top load, or semi-automatic — we fix all motor and sensor problems.</p>
+                    <a href="https://wa.me/917677369882?text=I%20need%20Washing%20Machine%20repair%20service." class="text-blue-600 font-bold inline-flex items-center group-hover:translate-x-2 transition-transform">
+                        Book Now <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- Service 4: Microwave Repair -->
+                <div class="service-card group bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl hover:border-blue-200 transition-all duration-300">
+                    <div class="service-icon w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1zm3 5h2m-2 4h2M15 8l2 2-2 2"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Microwave Repair</h3>
+                    <p class="text-slate-600 mb-6">Heating issues, panel repairs, and spark resolution for all types of ovens.</p>
+                    <a href="https://wa.me/917677369882?text=I%20need%20Microwave%20repair%20service." class="text-blue-600 font-bold inline-flex items-center group-hover:translate-x-2 transition-transform">
+                        Book Now <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- Service 5: Geyser Repair -->
+                <div class="service-card group bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl hover:border-blue-200 transition-all duration-300">
+                    <div class="service-icon w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Geyser Repair</h3>
+                    <p class="text-slate-600 mb-6">Safe and efficient element replacement and thermostat fixing for water heaters.</p>
+                    <a href="https://wa.me/917677369882?text=I%20need%20Geyser%20repair%20service." class="text-blue-600 font-bold inline-flex items-center group-hover:translate-x-2 transition-transform">
+                        Book Now <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- Service 6: LED TV Repair -->
+                <div class="service-card group bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-2xl hover:border-blue-200 transition-all duration-300">
+                    <div class="service-icon w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M7 4h10l2 2v10l-2 2H7l-2-2V6l2-2zm1 14l2 2m4-2l2 2"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">LED TV Repair</h3>
+                    <p class="text-slate-600 mb-6">Display issues, backlight faults, and sound repairs for Smart & LED TVs.</p>
+                    <a href="https://wa.me/917677369882?text=I%20need%20LED%20TV%20repair%20service." class="text-blue-600 font-bold inline-flex items-center group-hover:translate-x-2 transition-transform">
+                        Book Now <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex gap-16">
+                <div class="lg:w-1/2 mb-12 lg:mb-0">
+                    <h2 class="text-4xl font-bold mb-6">Visit Our Shop</h2>
+                    <p class="text-slate-400 text-lg mb-8">Have a query? Reach out to us directly or visit our service center in Chapra.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-600/20 rounded-lg flex items-center justify-center mr-4 mt-1 border border-blue-600/30">
+                                <svg class="w-6 h-6 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl">Address</h4>
+                                <p class="text-slate-400">Shop no. 1, Narayan Complex,<br>Lah Bazar, Chapra, Saran,<br>Bihar, 841301</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-orange-600/20 rounded-lg flex items-center justify-center mr-4 mt-1 border border-orange-600/30">
+                                <svg class="w-6 h-6 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-xl">Phone</h4>
+                                <p class="text-slate-400">+91 7677369882</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2">
+                    <div class="bg-white/5 p-8 rounded-3xl border border-white/10">
+                        <h3 class="text-2xl font-bold mb-6">Quick Enquiry</h3>
+                        <p class="text-slate-400 mb-8">Send us a message and we'll get back to you shortly.</p>
+                        <a href="https://wa.me/917677369882?text=Hello,%20I%20would%20like%20to%20inquire%20about%20your%20repair%20services." 
+                           class="flex items-center justify-center bg-green-500 hover:bg-green-600 text-white py-4 rounded-xl font-bold text-lg transition-all shadow-xl group">
+                            <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.025 3.107l-.696 2.541 2.596-.681c.851.465 1.77.712 2.834.712 3.18 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.766-5.759-5.766zm3.377 8.203c-.145.408-.847.822-1.18.874-.31.049-.661.077-1.13-.081-.295-.1-.65-.213-1.107-.406-1.956-.826-3.218-2.837-3.315-2.968-.098-.13-.78-.934-.78-1.785 0-.85.443-1.267.601-1.446.159-.18.344-.224.459-.224.115 0 .23 0 .328.005.104.004.244-.039.382.296.145.344.493 1.201.536 1.288.043.087.072.188.014.303-.058.115-.087.188-.173.289l-.261.303c-.087.101-.177.211-.077.382.1.171.445.733.954 1.186.656.583 1.209.765 1.381.85.172.086.273.072.374-.043l.433-.505c.101-.115.228-.098.358-.049.13.049.824.389.967.462s.239.111.275.174c.036.062.036.362-.109.77z"/></svg>
+                            Message on WhatsApp
+                        </a>
+                        <div class="mt-8 pt-8 border-t border-white/10">
+                            <h4 class="text-slate-500 uppercase text-xs tracking-widest font-bold mb-4">Coverage Area</h4>
+                            <p class="text-sm">Mainly serving Chapra, Saran and surrounding districts in Bihar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-slate-950 text-slate-500 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-white font-bold mb-2">Smart Enterprises</p>
+            <p class="text-sm">© 2024 Smart Enterprises. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Elements Scripts -->
+    <script>
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Sticky Nav logic
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
